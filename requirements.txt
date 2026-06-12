@@ -1,0 +1,5 @@
+gigachat
+python-dotenv
+pyTelegramBotAPI
+yandex-cloud-ml-sdk
+
